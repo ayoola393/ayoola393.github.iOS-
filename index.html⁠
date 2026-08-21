@@ -14,6 +14,730 @@
         }
 
         body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            padding-bottom: 40px;
+        }
+
+        /* Top Alert Banner */
+        .top-alert {
+            display: none;
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            left: 10px;
+            background-color: #fef2f2;
+            border: 1px solid #fca5a5;
+            color: #ef4444;
+            padding: 10px 14px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            z-index: 2000;
+        }
+
+        /* Auth Screen Styling */
+        .auth-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            background-color: #ffffff;
+        }
+
+        .auth-box {
+            width: 100%;
+            max-width: 380px;
+        }
+
+        .auth-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 6px;
+        }
+
+        .auth-sub {
+            font-size: 14px;
+            color: #64748b;
+            margin-bottom: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            color: #334155;
+            margin-bottom: 6px;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 14px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            font-size: 14px;
+            outline: none;
+            background-color: #ffffff;
+        }
+
+        .form-input:focus {
+            border-color: #f97316;
+        }
+
+        .btn-sign-in {
+            width: 100%;
+            background-color: #f97316;
+            color: #ffffff;
+            border: none;
+            padding: 14px;
+            border-radius: 8px;
+            font-weight: 800;
+            font-size: 14px;
+            cursor: pointer;
+            margin-top: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .auth-divider {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 12px;
+            margin: 20px 0;
+            font-weight: 600;
+        }
+
+        .btn-google {
+            width: 100%;
+            border: 1px solid #e2e8f0;
+            background-color: #f8fafc;
+            color: #475569;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .auth-footer {
+            text-align: center;
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        .auth-footer a {
+            color: #f97316;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        /* Top Bar Navigation */
+        header {
+            background-color: #ffffff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 16px;
+            border-bottom: 1px solid #e2e8f0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .icon-btn {
+            font-size: 18px;
+            color: #475569;
+            cursor: pointer;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .balance-badge {
+            background-color: #fff7ed;
+            color: #ea580c;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1px solid #ffedd5;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .avatar-circle {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background-color: #f1f5f9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            border: 1px solid #cbd5e1;
+        }
+
+        /* Dashboard Container */
+        .app-container {
+            max-width: 480px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+
+        .breadcrumb {
+            font-size: 12px;
+            color: #f97316;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .breadcrumb span {
+            color: #94a3b8;
+        }
+
+        /* Orange Balance Card */
+        .balance-banner {
+            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+            border-radius: 14px;
+            padding: 20px;
+            color: #ffffff;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 12px rgba(249, 115, 22, 0.25);
+        }
+
+        .balance-label {
+            font-size: 13px;
+            opacity: 0.9;
+            margin-bottom: 6px;
+        }
+
+        .balance-amount {
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .balance-actions {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .btn-icon-action {
+            width: 32px;
+            height: 32px;
+            border-radius: 6px;
+            background-color: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: #ffffff;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .btn-buy-number-orange {
+            margin-left: auto;
+            background-color: #ffffff;
+            color: #ea580c;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 800;
+            cursor: pointer;
+        }
+
+        /* Summary Section */
+        .summary-title {
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #334155;
+        }
+
+        .summary-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            padding: 14px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .summary-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background-color: #f8fafc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            color: #f97316;
+            border: 1px solid #f1f5f9;
+        }
+
+        .summary-info-title {
+            font-size: 12px;
+            color: #64748b;
+        }
+
+        .summary-info-val {
+            font-size: 15px;
+            font-weight: 800;
+            color: #0f172a;
+        }
+
+        /* Number Purchasing Card */
+        .buy-card {
+            background-color: #ffffff;
+            border-radius: 14px;
+            border: 1px solid #e2e8f0;
+            padding: 18px;
+            margin-bottom: 20px;
+        }
+
+        .dropdown-group {
+            margin-bottom: 14px;
+        }
+
+        .dropdown-group label {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            color: #475569;
+            margin-bottom: 6px;
+        }
+
+        .select-field {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            font-size: 14px;
+            outline: none;
+            background-color: #ffffff;
+            color: #0f172a;
+        }
+
+        .price-banner {
+            font-size: 13px;
+            color: #334155;
+            margin: 12px 0;
+        }
+
+        .price-banner span {
+            font-weight: 800;
+            color: #0f172a;
+        }
+
+        .btn-buy-submit {
+            width: 100%;
+            background-color: #f97316;
+            color: #ffffff;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        /* Empty State */
+        .empty-state {
+            text-align: center;
+            padding: 30px 10px;
+        }
+
+        .empty-icon {
+            font-size: 40px;
+            margin-bottom: 8px;
+        }
+
+        .empty-text {
+            font-size: 14px;
+            font-weight: 700;
+            color: #64748b;
+        }
+
+        /* Modal Guidelines Popup */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-color: rgba(15, 23, 42, 0.5);
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            z-index: 1000;
+        }
+
+        .modal-box {
+            background-color: #ffffff;
+            border-radius: 16px;
+            padding: 22px;
+            width: 100%;
+            max-width: 380px;
+            text-align: center;
+        }
+
+        .modal-icon-circle {
+            width: 44px;
+            height: 44px;
+            background-color: #f1f5f9;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 12px auto;
+            font-size: 20px;
+        }
+
+        .modal-title {
+            font-size: 18px;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 4px;
+        }
+
+        .modal-sub {
+            font-size: 12px;
+            color: #64748b;
+            margin-bottom: 16px;
+        }
+
+        .tips-list {
+            text-align: left;
+            font-size: 12px;
+            color: #475569;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .tips-list li {
+            margin-bottom: 8px;
+        }
+
+        .btn-modal-primary {
+            width: 100%;
+            background-color: #fff7ed;
+            color: #ea580c;
+            border: 1px solid #ffedd5;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-bottom: 8px;
+        }
+
+        .btn-modal-secondary {
+            width: 100%;
+            background-color: #f97316;
+            color: #ffffff;
+            border: none;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Insufficient Balance Top Alert -->
+    <div class="top-alert" id="topAlert">
+        <span>❌</span>
+        <span>Please Enter Email & Password.</span>
+    </div>
+
+    <!-- VIEW 1: SIGN IN PAGE -->
+    <div id="authView" class="auth-container">
+        <div class="auth-box">
+            <div class="auth-title">Sign In</div>
+            <div class="auth-sub">Enter your email and password to login</div>
+
+            <form onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="loginEmail" class="form-input" placeholder="Enter Email">
+                </div>
+
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="loginPassword" class="form-input" placeholder="Enter Password">
+                </div>
+
+                <button type="submit" class="btn-sign-in">SIGN IN</button>
+            </form>
+
+            <div class="auth-divider">OR</div>
+
+            <button class="btn-google">
+                <span>🔍</span> GOOGLE LOGIN CLOSED ❌
+            </button>
+
+            <div class="auth-footer">
+                Don't have an account ? <a href="#" onclick="handleLogin(event)">Sign Up</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIEW 2: MAIN DASHBOARD & BUY NUMBERS -->
+    <div id="mainDashboard" style="display: none;">
+        <header>
+            <div class="header-left">
+                <div class="icon-btn">🛒</div>
+                <div class="icon-btn">☰</div>
+            </div>
+            <div class="header-right">
+                <div class="icon-btn">☀️</div>
+                <div class="balance-badge">
+                    <span>🇳🇬</span> <span id="navBalance">₦95.9</span>
+                </div>
+                <div class="avatar-circle">👤</div>
+            </div>
+        </header>
+
+        <div class="app-container">
+            <div class="breadcrumb">Dashboard <span>/ Main</span></div>
+
+            <!-- Balance Banner -->
+            <div class="balance-banner">
+                <div class="balance-label">Available Balance :</div>
+                <div class="balance-amount" id="cardBalance">₦95.9</div>
+                <div class="balance-actions">
+                    <button class="btn-icon-action" onclick="addFunds()">+</button>
+                    <button class="btn-icon-action" onclick="addFunds()">💳</button>
+                    <button class="btn-buy-number-orange" onclick="showBuySection()">Buy Number</button>
+                </div>
+            </div>
+
+            <!-- Summary Block -->
+            <div id="summarySection">
+                <div class="summary-title">Summary</div>
+
+                <div class="summary-card">
+                    <div class="summary-icon">🛍️</div>
+                    <div>
+                        <div class="summary-info-title">Recharge - Life Time</div>
+                        <div class="summary-info-val">₦995</div>
+                    </div>
+                </div>
+
+                <div class="summary-card">
+                    <div class="summary-icon">📱</div>
+                    <div>
+                        <div class="summary-info-title">Number Purchased - Life Time</div>
+                        <div class="summary-info-val" id="purchasedCount">4</div>
+                    </div>
+                </div>
+
+                <div class="summary-card">
+                    <div class="summary-icon">💳</div>
+                    <div>
+                        <div class="summary-info-title">Refer Balance</div>
+                        <div class="summary-info-val">₦0</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Buy Numbers Section -->
+            <div id="buySection" style="display: none;">
+                <div class="summary-title">Buy Numbers</div>
+
+                <div class="buy-card">
+                    <div class="dropdown-group">
+                        <select class="select-field" id="serverSelect">
+                            <option value="">Select Server</option>
+                            <option value="1">Server 1</option>
+                            <option value="2">Server 2</option>
+                        </select>
+                    </div>
+
+                    <div class="dropdown-group">
+                        <select class="select-field" id="countrySelect" onchange="updatePrice()">
+                            <option value="">Select Country</option>
+                            <option value="USA">USA</option>
+                            <option value="Ukraine">Ukraine</option>
+                            <option value="Kazakhstan">Kazakhstan</option>
+                        </select>
+                    </div>
+
+                    <div class="dropdown-group">
+                        <select class="select-field" id="serviceSelect" onchange="updatePrice()">
+                            <option value="">Select Service</option>
+                            <option value="WhatsApp">WhatsApp</option>
+                            <option value="Facebook">Facebook</option>
+                            <option value="Telegram">Telegram</option>
+                        </select>
+                    </div>
+
+                    <div class="price-banner" id="priceDisplay" style="display: none;">
+                        The price of <span id="selectedServiceText">WhatsApp</span> is <span id="priceValText">₦6,075.00</span>
+                    </div>
+
+                    <button class="btn-buy-submit" onclick="executePurchase()">
+                        <span>🛒</span> Buy Number
+                    </button>
+                </div>
+
+                <div class="empty-state">
+                    <div class="empty-icon">🐸</div>
+                    <div class="empty-text">No Active Numbers</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Guidelines Modal -->
+    <div class="modal-overlay" id="tipsModal">
+        <div class="modal-box">
+            <div class="modal-icon-circle">ℹ️</div>
+            <div class="modal-title">Important Tips</div>
+            <div class="modal-sub">Number Verification Guides</div>
+
+            <ul class="tips-list">
+                <li>Delete and reinstall WhatsApp before getting a number</li>
+                <li>Avoid WhatsApp Business - Use Normal WhatsApp</li>
+                <li>Match your timezone and VPN with the number country</li>
+            </ul>
+
+            <button class="btn-modal-primary" onclick="closeModal()">Join WhatsApp Channel</button>
+            <button class="btn-modal-secondary" onclick="closeModal()">Continue to Buy Number</button>
+        </div>
+    </div>
+
+    <script>
+        let currentBalance = 95.9;
+
+        function triggerAlert(msg) {
+            let alertBox = document.getElementById('topAlert');
+            alertBox.querySelector('span:last-child').innerText = msg;
+            alertBox.style.display = 'flex';
+            setTimeout(() => {
+                alertBox.style.display = 'none';
+            }, 3000);
+        }
+
+        function handleLogin(e) {
+            e.preventDefault();
+            let email = document.getElementById('loginEmail').value;
+            let pass = document.getElementById('loginPassword').value;
+
+            if (!email || !pass) {
+                triggerAlert('Please Enter Email & Password.');
+                return;
+            }
+
+            document.getElementById('authView').style.display = 'none';
+            document.getElementById('mainDashboard').style.display = 'block';
+        }
+
+        function showBuySection() {
+            document.getElementById('tipsModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('tipsModal').style.display = 'none';
+            document.getElementById('summarySection').style.display = 'none';
+            document.getElementById('buySection').style.display = 'block';
+            window.scrollTo(0,0);
+        }
+
+        function updatePrice() {
+            let country = document.getElementById('countrySelect').value;
+            let service = document.getElementById('serviceSelect').value;
+            let priceDisplay = document.getElementById('priceDisplay');
+
+            if (country && service) {
+                priceDisplay.style.display = 'block';
+                document.getElementById('selectedServiceText').innerText = service;
+                
+                if (service === 'WhatsApp') {
+                    document.getElementById('priceValText').innerText = '₦6,075.00';
+                } else if (service === 'Facebook') {
+                    document.getElementById('priceValText').innerText = '₦1,200.00';
+                } else {
+                    document.getElementById('priceValText').innerText = '₦2,500.00';
+                }
+            } else {
+                priceDisplay.style.display = 'none';
+            }
+        }
+
+        function executePurchase() {
+            let country = document.getElementById('countrySelect').value;
+            let service = document.getElementById('serviceSelect').value;
+
+            if (!country || !service) {
+                triggerAlert('Please select both Country and Service.');
+                return;
+            }
+
+            // Trigger Insufficient Balance Alert like in the video
+            triggerAlert('Insufficient Balance');
+        }
+
+        function addFunds() {
+            let amount = prompt('Enter amount to deposit (₦):');
+            if (amount && !isNaN(amount)) {
+                currentBalance += parseFloat(amount);
+                document.getElementById('navBalance').innerText = '₦' + currentBalance.toLocaleString();
+                document.getElementById('cardBalance').innerText = '₦' + currentBalance.toLocaleString();
+                alert('Wallet updated successfully!');
+            }
+        }
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AYOOLA DIGITAL</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
             background-color: #f6f8fb;
             color: #1e293b;
             padding-bottom: 60px;
